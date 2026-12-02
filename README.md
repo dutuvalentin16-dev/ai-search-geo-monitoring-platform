@@ -2,7 +2,7 @@
 
 Independent SEO/GEO portfolio project that combines repeatable AI-response analysis, brand/competitor visibility, source citation intelligence, Google Search Console generative AI reporting, referral analytics and evidence-based content opportunities. Python, SQLite, FastAPI and an enterprise light/dark dashboard. **All public data is synthetic.** No affiliation with Google, Peec AI or any model provider.
 
-[Architecture](ARCHITECTURE.md) · [Data contracts](DATA_CONTRACTS.md) · [Interactive demo (after Pages deployment)](https://dutuvalentin16-dev.github.io/ai-search-geo-monitoring-platform/)
+[Architecture](ARCHITECTURE.md) · [Data contracts](DATA_CONTRACTS.md) · [Live dashboard](https://dutuvalentin16-dev.github.io/ai-search-geo-monitoring-platform/)
 
 ## Why it matters
 
@@ -58,7 +58,7 @@ docker build -t geo-demo .
 docker run --rm -p 127.0.0.1:8000:8000 geo-demo
 ```
 
-The 48 Python/API tests cover extraction, denominators, reconciliation, weighted CTR, import rejection, sentiment labels, canonical-only rendering and API scope. Chromium acceptance covers desktop/mobile, both themes, navigation, filters, evidence inspection and exports. CI rebuilds and compares generated files, runs browser tests, smoke-tests Docker and deploys static files to Pages only after the test job passes. Set Pages source to GitHub Actions on first setup. The `.gitattributes` file marks generated HTML as generated code for honest language statistics.
+The 48 Python/API tests cover extraction, denominators, reconciliation, weighted CTR, import rejection, sentiment labels, canonical-only rendering and API scope. Chromium acceptance covers desktop/mobile, both themes, navigation, filters, evidence inspection and exports. CI rebuilds and compares generated files, runs browser tests, smoke-tests Docker and deploys static files to Pages only after the test job passes. This repository publishes its validated dashboard through GitHub Actions. The `.gitattributes` file marks generated HTML as generated code for honest language statistics.
 
 ## Limitations
 
