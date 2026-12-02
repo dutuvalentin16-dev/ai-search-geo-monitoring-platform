@@ -1,0 +1,2 @@
+{"id":"example-1","engine":"synthetic import","status":"ok","text":"Aster Workspace is one option; Cobalt Desk is another.","citations":["https://aster.example.test/guides/small-offices"],"sentiment":{"Aster Workspace":"neutral"}}
+{"id":"example-2","engine":"synthetic import","status":"failed","text":"","citations":[]}

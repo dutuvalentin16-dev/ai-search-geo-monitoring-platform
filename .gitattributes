@@ -1,0 +1,4 @@
+* text=auto
+/docs/index.html linguist-generated=true
+/docs/snapshot.json linguist-generated=true
+/docs/*.csv linguist-generated=true
